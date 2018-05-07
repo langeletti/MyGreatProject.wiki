@@ -1,0 +1,1 @@
+![](http://www.club-belote.com/wp-content/uploads/2012/06/animation-jeu-de-cartes-300x275.gif)
